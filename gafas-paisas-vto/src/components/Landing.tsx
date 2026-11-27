@@ -93,18 +93,18 @@ export function Landing({ catalog, selectedId, onActivate }: Props) {
 
           <a
             href="https://catalogo-escandalo.netlify.app/catalogo.html"
-            aria-label="Ver el catálogo de Escándalo Boutique"
+            aria-label="Hazlo Escándalo. Abre el catálogo de Escándalo Boutique"
             className="group mt-7 grid max-w-[500px] grid-cols-[auto_minmax(0,1fr)] items-center gap-x-3 gap-y-3 rounded-2xl border border-[#ed8db7]/55 bg-[linear-gradient(115deg,#481020,#6e1230)] p-3 text-[#fff0f6] transition-colors hover:border-[#ffb9d8] focus-visible:outline-[#ffb9d8] sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:gap-x-4 sm:px-4"
           >
             <span className="grid size-12 place-items-center rounded-full border border-[#ffbad9]/65 bg-[#f9b5d3]">
               <Image src="/brand/escandalo-sello.png" alt="" width={36} height={36} className="h-9 w-9 object-contain" />
             </span>
             <span className="grid gap-0.5 leading-tight">
-              <span className="text-xs font-bold tracking-[.08em] text-[#ffc9e1] uppercase">Escándalo Boutique</span>
+              <span className="text-xs font-bold tracking-[.08em] text-[#ffc9e1] uppercase">Catálogo Escándalo</span>
               <span className="font-serif text-[1.25rem] leading-tight italic">Vístete para que te miren.</span>
             </span>
             <span className="col-span-2 grid min-h-11 place-items-center rounded-full bg-[#ffd2e7] px-3 py-2 text-center text-sm font-bold text-[#481020] transition-colors group-hover:bg-[#ffe3f0] sm:col-span-1">
-              Ver catálogo
+              Hazlo Escándalo
             </span>
           </a>
 
